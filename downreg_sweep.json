@@ -1,0 +1,122 @@
+{
+ "0.5": {
+  "th": 0.5,
+  "tau_slow": 28.674631171881398,
+  "tau_obs": 6.221640630587042,
+  "tau_layer_min": 6.4155410519408065,
+  "obs": 2.5083073179610338e-05,
+  "derived": 2.1547243832054603e-05,
+  "rng": 0.0016568709954711824,
+  "no_outer_region": false
+ },
+ "1": {
+  "th": 1.0,
+  "tau_slow": 55.39678042564818,
+  "tau_obs": 7.123610354730663,
+  "tau_layer_min": 6.630629891116882,
+  "obs": 2.3072253056977132e-05,
+  "derived": 2.420318196297847e-05,
+  "rng": 0.001616856370248665,
+  "no_outer_region": false
+ },
+ "2": {
+  "th": 2.0,
+  "tau_slow": 103.63570496715039,
+  "tau_obs": 10.41631251892177,
+  "tau_layer_min": 7.082682677987709,
+  "obs": 2.718247391586548e-05,
+  "derived": 3.4076988887549745e-05,
+  "rng": 0.0015421154394561487,
+  "no_outer_region": false
+ },
+ "3": {
+  "th": 3.0,
+  "tau_slow": 145.99520212017515,
+  "tau_obs": 15.034069119086427,
+  "tau_layer_min": 7.649175323601506,
+  "obs": 3.065598546836412e-05,
+  "derived": 4.739360452446026e-05,
+  "rng": 0.0014737449048319862,
+  "no_outer_region": false
+ },
+ "5": {
+  "th": 5.0,
+  "tau_slow": 216.90941808091577,
+  "tau_obs": 26.26660609609622,
+  "tau_layer_min": 213.838547520584,
+  "obs": 3.558012986304426e-05,
+  "derived": 7.707969745230283e-05,
+  "rng": 0.0013532645233275131,
+  "no_outer_region": false
+ },
+ "9": {
+  "th": 9.0,
+  "tau_slow": 320.76691623906595,
+  "tau_obs": 50.30843374945085,
+  "tau_layer_min": null,
+  "obs": null,
+  "derived": null,
+  "rng": null,
+  "no_outer_region": true
+ },
+ "15": {
+  "th": 15.0,
+  "tau_slow": 421.72047238504916,
+  "tau_obs": 81.88689515685623,
+  "tau_layer_min": null,
+  "obs": null,
+  "derived": null,
+  "rng": null,
+  "no_outer_region": true
+ },
+ "28": {
+  "th": 28.0,
+  "tau_slow": 540.0958191964359,
+  "tau_obs": 128.62296479250207,
+  "tau_layer_min": null,
+  "obs": null,
+  "derived": null,
+  "rng": null,
+  "no_outer_region": true
+ },
+ "50": {
+  "th": 50.0,
+  "tau_slow": 629.8520301138434,
+  "tau_obs": 170.6627482470224,
+  "tau_layer_min": null,
+  "obs": null,
+  "derived": null,
+  "rng": null,
+  "no_outer_region": true
+ },
+ "100": {
+  "th": 100.0,
+  "tau_slow": 704.3379140644556,
+  "tau_obs": 209.66096394209717,
+  "tau_layer_min": null,
+  "obs": null,
+  "derived": null,
+  "rng": null,
+  "no_outer_region": true
+ },
+ "200": {
+  "th": 200.0,
+  "tau_slow": 748.602146778325,
+  "tau_obs": 234.5389913461988,
+  "tau_layer_min": null,
+  "obs": null,
+  "derived": null,
+  "rng": null,
+  "no_outer_region": true
+ },
+ "300": {
+  "th": 300.0,
+  "tau_slow": 764.6196374454206,
+  "tau_obs": 243.84410641212438,
+  "tau_layer_min": null,
+  "obs": null,
+  "derived": null,
+  "rng": null,
+  "no_outer_region": true
+ }
+}

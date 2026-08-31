@@ -1,0 +1,62 @@
+{
+ "parameters": {
+  "k_down_recovery_h": 9.0,
+  "k_up_recovery_h": 28.0
+ },
+ "one cycle (24-28 h)": {
+  "actual": 9.368564840239735e-06,
+  "required": 0.00018805181861281106,
+  "tracking": 0.049819060030092684
+ },
+ "steady state (>12 h)": {
+  "actual": 1.3948659565499177e-05,
+  "required": 0.00018915634873772902,
+  "tracking": 0.07374142955592473
+ },
+ "sweep": {
+  "0.5": {
+   "tracking": 0.6124478785376516,
+   "scored_in_ten_case_set": true
+  },
+  "1": {
+   "tracking": 0.4236505943625151,
+   "scored_in_ten_case_set": true
+  },
+  "2": {
+   "tracking": 0.2553252741275749,
+   "scored_in_ten_case_set": true
+  },
+  "3": {
+   "tracking": 0.18623427615411334,
+   "scored_in_ten_case_set": true
+  },
+  "5": {
+   "tracking": 0.12754544500052462,
+   "scored_in_ten_case_set": true
+  },
+  "9": {
+   "tracking": 0.08697322936310434,
+   "scored_in_ten_case_set": false
+  },
+  "15": {
+   "tracking": 0.06563083207031029,
+   "scored_in_ten_case_set": false
+  },
+  "28": {
+   "tracking": 0.049819060030092684,
+   "scored_in_ten_case_set": false
+  },
+  "50": {
+   "tracking": 0.04297908731254851,
+   "scored_in_ten_case_set": false
+  },
+  "100": {
+   "tracking": 0.03923148336747218,
+   "scored_in_ten_case_set": false
+  },
+  "300": {
+   "tracking": 0.03679054216589928,
+   "scored_in_ten_case_set": false
+  }
+ }
+}

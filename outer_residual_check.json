@@ -1,0 +1,43 @@
+{
+ "masks": [
+  {
+   "mask_min": 10,
+   "state_ratio": 1.0638206295003156,
+   "observable_ratio": 0.7926499625033825
+  },
+  {
+   "mask_min": 15,
+   "state_ratio": 1.0966505813926255,
+   "observable_ratio": 0.4897377279682421
+  },
+  {
+   "mask_min": 20,
+   "state_ratio": 0.27777128227838205,
+   "observable_ratio": 0.14440802650483692
+  },
+  {
+   "mask_min": 25,
+   "state_ratio": 0.07210263089215725,
+   "observable_ratio": 0.036251392466163095
+  },
+  {
+   "mask_min": 30,
+   "state_ratio": 0.02841649054404296,
+   "observable_ratio": 0.007654988365431692
+  },
+  {
+   "mask_min": 40,
+   "state_ratio": 0.02841649054404296,
+   "observable_ratio": 0.005043976945288345
+  },
+  {
+   "mask_min": 60,
+   "state_ratio": 0.02841649054404296,
+   "observable_ratio": 0.005043976945288345
+  }
+ ],
+ "declared_mask_min": 30,
+ "sup_ydot": 7.781442904752125e-08,
+ "sup_delta_y": 3.1028991435670596e-05,
+ "state_norm_layer_min": 17.88000000000005
+}
